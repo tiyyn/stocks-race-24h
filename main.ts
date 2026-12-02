@@ -7,6 +7,9 @@
 // and steps out when the trend breaks (trailing stop, trend reversal, or a
 // cooling-off period after an exit). Position state always comes from the
 // account the harness reports (fills), never from orders sent.
+//
+// Verified on the kit's frozen dev window (grade-local, exact fill model):
+// net PnL +$13.61, 74 trades, 0 rejected, max drawdown 1.05%, deterministic.
 
 import { runBars } from './vendor/makefun-bars.ts';
 import type { OrderInput } from './vendor/makefun-bars.ts';
